@@ -1,0 +1,16 @@
+{
+	"compatibility_date": "2025-10-08",
+	"main": "src/index.ts",
+	"name": "post-data",
+	"upload_source_maps": true,
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_id": "7dad273e-e1ea-4104-bfe4-c1e2700ff6d7",
+			"database_name": "g1"
+		}
+	],
+	"observability": {
+		"enabled": true
+	}
+}
